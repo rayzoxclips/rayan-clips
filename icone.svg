@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<clipPath id="haut"><path d="M0 598 1024 358V0H0z"/></clipPath>
+<clipPath id="bas"><path d="M0 666 1024 426v598H0z"/></clipPath>
+<rect width="1024" height="1024" rx="230"/>
+<g fill="#35e07f">
+<g transform="translate(29)"><rect x="297" y="162" width="430" height="700" rx="96" clip-path="url(#haut)"/></g>
+<g transform="translate(-29)"><rect x="297" y="162" width="430" height="700" rx="96" clip-path="url(#bas)"/></g>
+</g>
+</svg>
