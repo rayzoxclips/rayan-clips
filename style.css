@@ -1,0 +1,15 @@
+:root { color-scheme: dark; --fond: #000; --encre: #f1f5f2; --gris: #a2ada6; --trait: #333a36; --vert: #35e07f; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fond); color: var(--encre); font: 17px/1.6 system-ui, "Segoe UI", sans-serif; }
+main, footer { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+main { padding-top: 4rem; padding-bottom: 3rem; }
+img { width: 4rem; height: 4rem; display: block; }
+h1 { font-size: 2.2rem; line-height: 1.15; letter-spacing: -0.02em; margin: 1.5rem 0 0.75rem; text-wrap: balance; }
+h2 { font-size: 1.2rem; margin: 2.5rem 0 0.5rem; }
+p, ul { margin: 0.5rem 0; }
+ul { padding-left: 1.2rem; }
+li { margin: 0.35rem 0; }
+a { color: var(--vert); text-underline-offset: 3px; }
+.doux { color: var(--gris); }
+footer { border-top: 1px solid var(--trait); padding-top: 1.25rem; padding-bottom: 3rem; color: var(--gris); font-size: 0.95rem; }
+footer a { margin-right: 1.25rem; white-space: nowrap; }
